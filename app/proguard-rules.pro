@@ -1,8 +1,0 @@
--keep class com.yausername.** { *; }
--keep class org.apache.commons.compress.** { *; }
--keep class com.fasterxml.jackson.** { *; }
--keepattributes *Annotation*,Signature
--dontwarn com.fasterxml.jackson.**
--dontwarn org.apache.commons.compress.**
--dontwarn java.beans.**
--dontwarn org.w3c.dom.bootstrap.DOMImplementationRegistry
